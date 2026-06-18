@@ -1,4 +1,6 @@
 .env
+.env.*
+!.env.example
 
 # Logs
 *.log
@@ -7,6 +9,15 @@
 *.db
 agent_economy.db
 
+# Private keys and certificates
+*.pem
+*.key
+*.cert
+
 # Python compiled files
 __pycache__/
 *.pyc
+
+# Virtual Environments
+venv/
+.venv/
