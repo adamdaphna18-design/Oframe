@@ -10,3 +10,15 @@ agent_economy.db
 # Python compiled files
 __pycache__/
 *.pyc
+
+# Environment files
+.env.*
+!.env.example
+
+# Keys and Certificates
+*.pem
+*.key
+*.cert
+
+# Virtual Environments
+venv/
