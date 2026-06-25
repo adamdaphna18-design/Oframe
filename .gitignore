@@ -1,4 +1,12 @@
+# Environment variables
 .env
+.env.*
+!.env.example
+
+# Secrets / Private Keys
+*.pem
+*.key
+*.cert
 
 # Logs
 *.log
@@ -6,6 +14,10 @@
 # Databases
 *.db
 agent_economy.db
+
+# Virtual environments
+venv/
+env/
 
 # Python compiled files
 __pycache__/
