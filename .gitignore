@@ -1,4 +1,13 @@
+# Environments
 .env
+.env.*
+!.env.example
+venv/
+
+# Private keys/certificates
+*.pem
+*.key
+*.cert
 
 # Logs
 *.log
